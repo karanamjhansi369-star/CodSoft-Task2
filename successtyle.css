@@ -1,0 +1,35 @@
+body{
+font-family: Arial;
+background: linear-gradient(135deg,#ece9ff,#dcd5ff);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.success-box{
+background:white;
+padding:40px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+h1{
+color:#4b2e83;
+margin-bottom:20px;
+}
+
+button{
+padding:10px 20px;
+border:none;
+border-radius:8px;
+background:#f4a259;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#e68a3c;
+}
